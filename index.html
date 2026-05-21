@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Membership Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Member Registration</h2>
+
+  <form id="memberForm">
+
+    <input type="text" id="name" placeholder="Member Name" required>
+
+    <input type="text" id="address" placeholder="Address" required>
+
+    <input type="text" id="aadhaar" placeholder="Aadhaar Number" required>
+
+    <input type="date" id="dob" required>
+
+    <input type="text" id="mobile" placeholder="Mobile Number" required>
+
+    <input type="text" id="referral" placeholder="Referral Code">
+
+    <input type="file" id="paymentScreenshot">
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <div id="successBox"></div>
+
+</div>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
